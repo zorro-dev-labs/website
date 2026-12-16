@@ -42,8 +42,8 @@ a:hover{color:var(--orange-dark)}
 .card h3{margin:8px 0 0;font-size:28px;letter-spacing:-0.02em;line-height:1.15}
 .card p{margin:0;color:var(--grey)}
 .card .meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.tag{font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:var(--paper)}
-.tag.live{background:var(--orange);color:var(--ink)}
+.tag{align-self:flex-start;font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:var(--paper)}
+.tag.live{background:#FCE6DB;color:var(--ink)}
 .btn{display:inline-block;font-weight:700;text-decoration:none;background:var(--ink);color:var(--paper);padding:12px 20px;border-radius:999px;min-height:44px}
 .btn:hover{background:var(--orange);color:var(--ink)}
 .card.soon{background:transparent;border:2px dashed var(--line)}
